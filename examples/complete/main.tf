@@ -1,6 +1,7 @@
 module "roboshop" {
   #source = "../terraform-aws-vpc"
-  source = "git::https://github.com/daws-76s/terraform-aws-vpc.git?ref=main"
+  source = "git::https://github.com/Mahaboobbasha69/terraform-aws-vpc.git?ref=main"
+  #https://github.com/daws-76s/terraform-aws-vpc.git
   project_name = var.project_name
   environment = var.environment
   common_tags = var.common_tags
